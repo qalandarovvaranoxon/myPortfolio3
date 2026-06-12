@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Kalandarova Ra'noxon</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="spotlight" id="spotlight"></div>
+
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">
+      <svg viewBox="-90 -90 180 180" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="navgrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#f0abfc"/>
+            <stop offset="100%" stop-color="#c026d3"/>
+          </linearGradient>
+        </defs>
+        <polygon points="0,-78 18,-27 72,-24 30,12 44,63 0,36 -44,63 -30,12 -72,-24 -18,-27"
+          fill="none" stroke="url(#navgrad)" stroke-width="5" stroke-linejoin="round"/>
+        <text x="0" y="14" text-anchor="middle"
+          font-family="Georgia,serif" font-size="48" font-weight="700"
+          fill="url(#navgrad)">R</text>
+      </svg>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">Haqimda</a></li>
+      <li><a href="#skills">Ko'nikmalar</a></li>
+      <li><a href="#projects">Loyihalar</a></li>
+      <li><a href="#contact">Aloqa</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Frontend Developer</p>
+      <h1 class="hero-title">
+        Ra'noxon<br />
+        <span class="hero-title--accent">Kalandarova</span>
+      </h1>
+      <p class="hero-sub">
+        Zamonaviy web ilovalar yarataman —<br />
+        toza kod, chiroyli interfeys.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn--primary">Loyihalarni ko'rish</a>
+        <a href="#contact" class="btn btn--ghost">Bog'lanish</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar">
+          <svg viewBox="-90 -90 180 180" width="120" height="120" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f0abfc" stop-opacity="0.3"/>
+                <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f0abfc"/>
+                <stop offset="100%" stop-color="#c026d3"/>
+              </linearGradient>
+            </defs>
+            <circle cx="0" cy="0" r="88" fill="url(#glow1)"/>
+            <polygon points="0,-78 18,-27 72,-24 30,12 44,63 0,36 -44,63 -30,12 -72,-24 -18,-27"
+              fill="none" stroke="url(#grad1)" stroke-width="2.5" stroke-linejoin="round"/>
+            <polygon points="0,-52 12,-18 48,-16 20,8 30,42 0,24 -30,42 -20,8 -48,-16 -12,-18"
+              fill="none" stroke="#c026d3" stroke-width="1" stroke-linejoin="round"/>
+            <text x="0" y="14" text-anchor="middle"
+              font-family="Georgia,serif" font-size="42" font-weight="700"
+              fill="url(#grad1)">R</text>
+          </svg>
+        </div>
+      </div>
+      <div class="floating-tag tag-1">JavaScript</div>
+      <div class="floating-tag tag-2">HTML</div>
+      <div class="floating-tag tag-3">CSS</div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-label">Haqimda</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Kod orqali<br /><em>g'oyalar</em> yarataman</h2>
+          <p>Men Xorazmlik frontend developerman. 1 yildan ortiq tajribam bor — kichik loyihalar ustida ishlaganman.</p>
+          <p>Har bir loyihaga muammo yechuvchi sifatida yondashaman: avval foydalanuvchi nuqtai nazarini, so'ngra kod arxitekturasini o'ylayman.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">15+</span>
+            <span class="stat-label">tugallangan loyiha</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">15+</span>
+            <span class="stat-label">Netlify da joylashgan</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">HTML / CSS / JS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-label">Ko'nikmalar</div>
+      <h2 class="section-title">Nima bilan <em>ishlayman</em></h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">⬡</div>
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML / CSS / JS</li>
+            <li>Responsive dizayn</li>
+            <li>DOM manipulyatsiya</li>
+            <li>Tailwind CSS</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">◈</div>
+          <h3>Loyihalar turi</h3>
+          <ul>
+            <li>Web ilovalar</li>
+            <li>Ta'lim platformalar</li>
+            <li>Interaktiv o'yinlar</li>
+            <li>E-Commerce</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">◎</div>
+          <h3>Asboblar</h3>
+          <ul>
+            <li>Git & GitHub</li>
+            <li>Netlify</li>
+            <li>Figma</li>
+            <li>VS Code</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-label">Loyihalar</div>
+      <h2 class="section-title">Haqiqiy <em>ishlarim</em></h2>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Hammasi</button>
+        <button class="filter-btn" data-filter="app">Ilovalar</button>
+        <button class="filter-btn" data-filter="game">O'yinlar</button>
+        <button class="filter-btn" data-filter="tool">Asboblar</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <div class="project-card project-card--featured" data-category="app">
+          <div class="project-tag">E-Commerce</div>
+          <h3>Mini Savdo</h3>
+          <p>Onlayn do'kon ilovasi — mahsulotlarni ko'rish, savatga qo'shish va buyurtma qilish imkoniyati.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://minisavdo.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/minisavdo" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="app">
+          <div class="project-tag">Auth</div>
+          <h3>Login Sahifasi</h3>
+          <p>Foydalanuvchi ro'yxatdan o'tish va kirish sahifasi. Validatsiya va xatolik xabarlari bilan.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://strong-stardust-3c3422.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/login" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="tool">
+          <div class="project-tag">Kalkulyator</div>
+          <h3>Kalkulyatr 3</h3>
+          <p>To'liq funksional kalkulyator. Asosiy va ilmiy amallar, klaviatura yordami.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://calculatr-45fe79.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/kalkulyatr3" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="app">
+          <div class="project-tag">Oila daraxti</div>
+          <h3>Familiy Tree</h3>
+          <p>Oila shajarasi — qarindoshlarni qo'shish, ko'rish va interaktiv daraxt ko'rinishi.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://astonishing-kataifi-515663.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/FamiliyTree" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="tool">
+          <div class="project-tag">Konverter</div>
+          <h3>Harorat Konverteri</h3>
+          <p>Celsius, Fahrenheit va Kelvin o'rtasida haroratni aylantiruvchi qulay ilova.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://temperaturefinderrr.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/temperature" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="tool">
+          <div class="project-tag">Matn</div>
+          <h3>Matnni Teskari Aylantirish</h3>
+          <p>Kiritilgan matnni teskari tartibda ko'rsatuvchi yordamchi ilova.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://reversingtext.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/rverstextt" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="game">
+          <div class="project-tag">O'yin</div>
+          <h3>Son Toping</h3>
+          <p>Tasodifiy son topish o'yini. Maslahatlar va urinishlar soni hisoblanadi.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://findnumberrandomly.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/findnumber" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="app">
+          <div class="project-tag">Tug'ilgan kun</div>
+          <h3>Happy Birthday 🎂</h3>
+          <p>Tug'ilgan kun tabrik sahifasi — animatsiyalar, musiqa va maxsus xabar bilan.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://happybirthday729.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/HBD" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="app">
+          <div class="project-tag">Interaktiv</div>
+          <h3>Lampochka</h3>
+          <p>Lampochkani yoqish va o'chirish — oddiy interaktiv animatsiyali ilova.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://lamp-on-off729.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/Lampochka" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="app">
+          <div class="project-tag">Shajara</div>
+          <h3>Shajara 2</h3>
+          <p>Kengaytirilgan oila shajarasi ilovasi — ikkinchi versiya, qo'shimcha funksiyalar bilan.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://shajara2-shajara-0502c2.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/shajara2" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="app">
+          <div class="project-tag">Ta'lim</div>
+          <h3>Education Center</h3>
+          <p>Ta'lim markazi veb-sayti — kurslar, o'qituvchilar va ro'yxatdan o'tish sahifalari.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://mellow-bonbon-7dc3f4.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/educationcenter" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="tool">
+          <div class="project-tag">Counter</div>
+          <h3>Counter Num</h3>
+          <p>Raqam hisoblagich — ko'paytirish, kamaytirish, nolga qaytarish funksiyalari.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://countinnum-pav-51183d.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/counterNum" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="tool">
+          <div class="project-tag">Eslatma</div>
+          <h3>Write Note</h3>
+          <p>Eslatmalar yozish ilovasi — qo'shish, o'chirish va saqlash imkoniyati bilan.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://writenote77.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/WriteNote" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="tool">
+          <div class="project-tag">Sog'liq</div>
+          <h3>Timer for Eye</h3>
+          <p>Ko'z uchun dam olish taymer — 20-20-20 qoidasiga asoslangan. Uzoq vaqt ekran ko'rayotganlar uchun.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://timerforeye.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/Timer-forEye" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="game">
+          <div class="project-tag">Test</div>
+          <h3>English Test</h3>
+          <p>Ingliz tili bilimini sinash testi — savol-javob, ball hisoblash va natija ko'rsatish.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/qalandarovvaranoxon/englishTest" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="app">
+          <div class="project-tag">Tug'ilgan kun</div>
+          <h3>Birthday</h3>
+          <p>Tug'ilgan kun sanasini hisoblash va tabrik sahifasi — kuni, oyi va yilga asoslangan.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://tubular-selkie-33a9bd.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/birthday" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="tool">
+          <div class="project-tag">Raqam</div>
+          <h3>SON</h3>
+          <p>Raqamlar bilan ishlash — kiritilgan raqamni tahlil qiluvchi yordamchi ilova.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://glowing-bonbon-f1c420.netlify.app" target="_blank" class="link-arrow">Demo →</a>
+            <a href="https://github.com/qalandarovvaranoxon/SON" target="_blank" class="link-arrow">GitHub →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-label">Aloqa</div>
+      <div class="contact-inner">
+        <h2 class="section-title">Birgalikda<br /><em>ishlaylikmi?</em></h2>
+        <p class="contact-sub">Yangi loyiha, hamkorlik yoki shunchaki salomlashish — xabar yozing.</p>
+        <a href="mailto:ranoxonqalandarovva7@gmail.com" class="btn btn--primary btn--large">
+          Send me Email
+        </a>
+        <div class="social-links">
+          <a href="https://github.com/qalandarovvaranoxon" target="_blank" class="social-link">GitHub</a>
+          <a href="https://www.linkedin.com/in/ranoxon-qalandarova-708591397/" target="_blank" class="social-link">LinkedIn</a>
+          <a href="https://t.me/raya_mi7" target="_blank" class="social-link">Telegram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© 2025–2026 Kalandarova Ra'noxon</span>
+    <span>Xorazm, O'zbekiston</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
